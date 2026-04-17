@@ -46,7 +46,10 @@ public:
 
     string toString() const;
 
-    // TODO: Student can add more methods if needed
+    // THÊM 3 HÀM NÀY:
+    int getId() const { return id; }
+    string getTitle() const { return title; }
+    int getScore() const { return score; }
 };
 
 // =======================
